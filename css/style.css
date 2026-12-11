@@ -4,7 +4,7 @@
   padding: 0;
 }
 
-body{
+body {
   font-family: sans-serif;
 }
 
@@ -13,7 +13,8 @@ body{
   margin: auto;
 }
 
-a, span {
+a,
+span {
   display: inline-block;
 }
 
@@ -25,14 +26,22 @@ a {
   clear: both;
 }
 
+/* Home */
+
 #home .header {
-  background-color: #F5F3FF;
-  border: 1px solid #ddd6ff
+  background-color: #f5f3ff;
+  border: 1px solid #ddd6ff;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 999;
 }
 
-#home .nav {
+/* Navbar */
+
+#home .header .nav {
   padding: 16px 24px;
-;
 }
 
 #home .nav .left {
@@ -40,7 +49,7 @@ a {
   float: left;
 }
 
-#home .nav .left a{
+#home .nav .left a {
   color: #333;
   font-size: 24px;
   line-height: 32px;
@@ -52,7 +61,7 @@ a {
 #home .nav .left .icon {
   width: 40px;
   height: 40px;
-  background-color: #8E51FF;
+  background-color: #8e51ff;
   border-radius: 8px;
   float: left;
   margin-right: 8px;
@@ -62,20 +71,88 @@ a {
   width: fit-content;
   float: right;
   margin-top: 10px;
-
 }
 
-#home .nav .right a{
+#home .nav .right a {
   color: #333;
   line-height: 24px;
-  margin-right: 48px;
+  margin-right: 40px;
   font-weight: 500;
 }
 
 #home .nav .right a.first {
   color: #7f22fe;
+  border-bottom: 2px solid #7f22fe;
 }
 
 #home .nav .right a.last {
   margin-right: 0;
+}
+
+/* hero */
+
+#home .hero {
+  padding: 176px 0 96px;
+  margin-block: 96px;
+}
+
+#home .hero .hero-img {
+  width: 45%;
+  float: left;
+  padding: 20px;
+  border: 2px solid #e1e3e7;
+  border-radius: 24px;
+  margin: 0 64px 0 20px;
+}
+
+#home .hero .hero-img img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+#home .hero .hero-desc {
+  width: 46%;
+  float: left;
+  position: relative;
+  margin-top: 15px;
+}
+
+#home .hero .hero-desc .spans {
+  position: absolute;
+  width: 100%;
+  top: -15px;
+  left: 0;
+}
+
+#home .hero .hero-desc .span {
+  color: #fff;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  background-color: #a583fe;
+  padding: 4px 12px;
+  margin-right: 12px;
+  border-radius: 3.40282e38px;
+}
+
+#home .hero .hero-desc h1{
+  font-size: 48px;
+  line-height: 60px;
+  font-weight: 700;
+  color: #333;
+  margin: 32px 0 16px;
+}
+
+#home .hero .hero-desc h1 .pro {
+  color: #7f22fe;
+}
+
+#home .hero .hero-desc p {
+  font-size: 20px;
+  line-height: 33px;
+  color: #333;
+}
+
+#home .hero .hero-desc .price {
+  margin-top: 32px;
 }
