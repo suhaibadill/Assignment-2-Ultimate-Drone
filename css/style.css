@@ -6,11 +6,30 @@
 
 body {
   font-family: sans-serif;
+  color: #333;
 }
 
 .container {
-  width: 50%;
+  width: 1200px;
   margin: auto;
+  overflow: hidden;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.section-header h2 {
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+#features .section-header p {
+  font-size: 20px;
+  line-height: 28px;
 }
 
 a,
@@ -33,6 +52,10 @@ a {
   border-radius: 3.40282e38px;
 }
 
+.special-word {
+  color: #7f22fe;
+}
+
 .clear-fix {
   clear: both;
 }
@@ -42,6 +65,10 @@ a {
 }
 
 /* Home */
+
+#home {
+  padding-bottom: 96px;
+}
 
 #home .header {
   background-color: #f5f3ff;
@@ -56,7 +83,7 @@ a {
 /* Navbar */
 
 #home .header .nav {
-  padding: 16px 24px;
+  padding: 16px 0;
 }
 
 #home .nav .left {
@@ -85,13 +112,14 @@ a {
 #home .nav .right {
   width: fit-content;
   float: right;
-  margin-top: 10px;
+  margin-top: 8px;
+  padding-right: 48px;
 }
 
 #home .nav .right a {
   color: #333;
   line-height: 24px;
-  margin-right: 40px;
+  margin-right: 30px;
   font-weight: 500;
 }
 
@@ -107,19 +135,18 @@ a {
 /* hero */
 
 #home .hero {
-  /* height: 100vh; */
-  padding: 176px 0 96px;
-  margin-block: 96px;
+  padding-top: 176px;
+  margin-top: 96px;
 }
 
 #home .hero .hero-img {
-  width: 45%;
+  width: 45.5%;
   float: left;
   padding: 20px;
   border: 2px solid #e1e3e7;
   border-radius: 24px;
-  margin: 0 64px 0 20px;
   position: relative;
+  margin-right: 64px;
 }
 
 #home .hero .hero-img .special {
@@ -131,39 +158,26 @@ a {
 
 #home .hero .hero-img img {
   width: 100%;
+  height: 500px;
   border-radius: 16px;
 }
 
 #home .hero .hero-desc {
-  width: 46%;
+  width: 49%;
   float: left;
   position: relative;
-  margin-top: 15px;
-}
-
-#home .hero .hero-desc .spans {
-  position: absolute;
-  width: 100%;
-  top: -15px;
-  left: 0;
 }
 
 #home .hero .hero-desc h1 {
   font-size: 48px;
   line-height: 60px;
   font-weight: 700;
-  color: #333;
-  margin: 32px 0 16px;
-}
-
-#home .hero .hero-desc h1 .pro {
-  color: #7f22fe;
+  margin: 16px 0;
 }
 
 #home .hero .hero-desc .hero-pg {
   font-size: 20px;
   line-height: 33px;
-  color: #333;
 }
 
 #home .hero .hero-desc .price {
@@ -186,7 +200,6 @@ a {
   font-size: 24px;
   line-height: 32px;
   text-decoration: line-through;
-  color: #333;
 }
 
 #home .hero .hero-desc .price .save {
@@ -201,7 +214,6 @@ a {
 
 #home .hero .hero-desc .price .price-desc {
   line-height: 24px;
-  color: #333;
   margin-top: 16px;
 }
 
@@ -229,3 +241,162 @@ a {
 }
 
 /* Features */
+
+#features {
+  margin-top: 96px;
+  background-color: #f7f5ff;
+  padding: 80px 0;
+}
+
+#features .cards .card {
+  width: 33.334%;
+  float: left;
+  padding: 0 24px 24px 0;
+}
+
+#features .cards .card .inner {
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 24px;
+  box-shadow: 0 10px 30px #3223500d;
+}
+
+#features .cards .card .inner .card-icon {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 24px;
+  border-radius: 16px;
+}
+
+#features .cards .card .inner .icon-one {
+  background-color: #ede9fe;
+}
+
+#features .cards .card .inner .icon-two {
+  background-color: #cefafe;
+}
+
+#features .cards .card .inner .icon-three {
+  background-color: #d0fae5;
+}
+
+#features .cards .card .inner .icon-four {
+  background-color: #ffedd4;
+}
+
+#features .cards .card .inner .icon-five {
+  background-color: #dff2fe;
+}
+
+#features .cards .card .inner .icon-six {
+  background-color: #ffe4e6;
+}
+
+#features .cards .card .inner .card-number {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+#features .cards .card .inner .camera {
+  color: #8e51ff;
+}
+
+#features .cards .card .inner .photography {
+  color: #0092b8;
+}
+
+#features .cards .card .inner .endurance {
+  color: #096;
+}
+
+#features .cards .card .inner .connectivity {
+  color: #e55c00;
+}
+
+#features .cards .card .inner .safety {
+  color: #0084d1;
+}
+
+#features .cards .card .inner .performance {
+  color: #eb0040;
+}
+
+#features .cards .card .inner h3 {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+#features .cards .card .inner p {
+  line-height: 26px;
+}
+
+#features .cards .card .inner .values {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid #eee9f5;
+}
+
+#features .cards .card .inner .values .value {
+  display: block;
+  font-size: 26px;
+  line-height: 38px;
+  font-weight: 800;
+  color: #6b4ea0;
+}
+
+#features .cards .card .inner .values .value-desc {
+  font-size: 14px;
+  line-height: 21px;
+  color: #777;
+}
+
+#features .cards .small .inner .values {
+  margin-bottom: 26px;
+}
+
+#features .banner {
+  margin: 24px 24px 0 0;
+  padding: 48px;
+  background-color: #7f22fe;
+  border-radius: 24px;
+}
+
+#features .banner .banner-text {
+  float: left;
+}
+
+#features .banner .banner-text .sub-header {
+  line-height: 24px;
+  font-weight: 600;
+  color: #ddd6ff;
+  margin-bottom: 8px;
+}
+
+#features .banner .banner-text h3 {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+#features .banner .banner-text p {
+  font-weight: 24px;
+  color: #ede9fe;
+}
+
+#features .banner a {
+  color: #7f22fe;
+  background-color: #fff;
+  line-height: 24px;
+  font-weight: 700;
+  padding: 16px 28px;
+  float: right;
+  border-radius: 3.40282e38px;
+  margin-top: 24px;
+}
