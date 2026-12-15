@@ -412,18 +412,18 @@ a {
 }
 
 #reviews .rating-card {
-  width: 33.33%;
+  width: 30%;
   float: left;
-  padding-right: 24px;
+  padding-right: 40px;
 }
 
 #reviews .rating-card .inner {
-  border: 2px solid #e1e3e7;
+border: 2px solid #e1e3e7;
   padding: 32px;
   border-radius: 24px;
 }
 
-#reviews .rating-card .inner .rating-card-header .rating-number {
+#reviews .rating-card  .rating-card-header .rating-number {
   font-size: 60px;
   line-height: 60px;
   font-weight: 700;
@@ -431,53 +431,53 @@ a {
   margin-bottom: 8px;
 }
 
-#reviews .rating-card .inner .rating-card-header {
+#reviews .rating-card  .rating-card-header {
   margin-bottom: 32px;
 }
 
-#reviews .rating-card .inner .rating-card-header .rating-stars {
+#reviews .rating-card .rating-card-header .rating-stars {
   margin-bottom: 8px;
 }
 
-#reviews .rating-card .inner .rating-card-header p {
+#reviews .rating-card  .rating-card-header p {
   line-height: 24px;
   font-weight: 500;
   text-align: center;
 }
 
-#reviews .rating-card .inner .rating-card-footer {
+#reviews .rating-card  .rating-card-footer {
   margin-top: 32px;
   padding-top: 24px;
   border-top: 1px solid #eee9f5;
   text-align: center;
 }
 
-#reviews .rating-card .inner .rating-card-footer .percentage {
+#reviews .rating-card .rating-card-footer .percentage {
   width: 50%;
   float: left;
   padding-left: 16px;
 }
 
-#reviews .rating-card .inner .rating-card-footer .quality-rating {
+#reviews .rating-card  .rating-card-footer .quality-rating {
   width: 50%;
   float: left;
 }
 
-#reviews .rating-card .inner .rating-card-footer .number {
+#reviews .rating-card  .rating-card-footer .number {
   font-size: 24px;
   line-height: 32px;
   font-weight: 700;
 }
 
-#reviews .rating-card .inner .rating-card-footer .desc {
+#reviews .rating-card  .rating-card-footer .desc {
   font-size: 14px;
   line-height: 20px;
 }
 
 #reviews .customers-reiews {
-  width: 66.67%;
+  width: 70%;
   float: left;
-  padding-inline: 24px;
+  padding-right: 24px;
 }
 
 #reviews .customers-reiews .customer {
@@ -533,6 +533,18 @@ a {
 }
 
 #reviews .customers-reiews .customer .custmoer-comment {
+  max-width: 738px;
   font-size: 18px;
   line-height: 29px;
+}
+
+#reviews .customers-reiews button {
+  margin: auto   ;
+  text-align: center;
+  padding: 12px 32px;
+  background-color: #7f22fe;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 3.40282e38px;
 }
