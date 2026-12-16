@@ -66,6 +66,18 @@ a {
   padding-block: 96px;
 }
 
+.padding-top-23{
+  padding-top: 23px;
+}
+
+.icon {
+  width: 40px;
+  height: 40px;
+  background-color: #8e51ff;
+  border-radius: 8px;
+  float: left;
+  margin-right: 8px;
+}
 /* Home */
 
 #home {
@@ -102,7 +114,7 @@ a {
   margin-top: 5px;
 }
 
-#home .nav .left .icon {
+.icon {
   width: 40px;
   height: 40px;
   background-color: #8e51ff;
@@ -418,12 +430,12 @@ a {
 }
 
 #reviews .rating-card .inner {
-border: 2px solid #e1e3e7;
+  border: 2px solid #e1e3e7;
   padding: 32px;
   border-radius: 24px;
 }
 
-#reviews .rating-card  .rating-card-header .rating-number {
+#reviews .rating-card .rating-card-header .rating-number {
   font-size: 60px;
   line-height: 60px;
   font-weight: 700;
@@ -431,7 +443,7 @@ border: 2px solid #e1e3e7;
   margin-bottom: 8px;
 }
 
-#reviews .rating-card  .rating-card-header {
+#reviews .rating-card .rating-card-header {
   margin-bottom: 32px;
 }
 
@@ -439,13 +451,13 @@ border: 2px solid #e1e3e7;
   margin-bottom: 8px;
 }
 
-#reviews .rating-card  .rating-card-header p {
+#reviews .rating-card .rating-card-header p {
   line-height: 24px;
   font-weight: 500;
   text-align: center;
 }
 
-#reviews .rating-card  .rating-card-footer {
+#reviews .rating-card .rating-card-footer {
   margin-top: 32px;
   padding-top: 24px;
   border-top: 1px solid #eee9f5;
@@ -458,18 +470,18 @@ border: 2px solid #e1e3e7;
   padding-left: 16px;
 }
 
-#reviews .rating-card  .rating-card-footer .quality-rating {
+#reviews .rating-card .rating-card-footer .quality-rating {
   width: 50%;
   float: left;
 }
 
-#reviews .rating-card  .rating-card-footer .number {
+#reviews .rating-card .rating-card-footer .number {
   font-size: 24px;
   line-height: 32px;
   font-weight: 700;
 }
 
-#reviews .rating-card  .rating-card-footer .desc {
+#reviews .rating-card .rating-card-footer .desc {
   font-size: 14px;
   line-height: 20px;
 }
@@ -538,13 +550,112 @@ border: 2px solid #e1e3e7;
   line-height: 29px;
 }
 
-#reviews .customers-reiews button {
-  margin: auto   ;
+#reviews .customers-reiews .btn {
   text-align: center;
-  padding: 12px 32px;
+}
+
+#reviews .customers-reiews a {
+  padding: 16px 32px;
   background-color: #7f22fe;
   color: #fff;
   font-weight: 600;
   border: none;
   border-radius: 3.40282e38px;
+  margin: 0;
+}
+
+/*  */
+
+#relatedProducts {
+  background-color: #f7f5ff;
+}
+
+#relatedProducts .related-items .item {
+  width: 25%;
+  padding-left: 30px;
+  float: left;
+}
+
+#relatedProducts .related-items .item .inner {
+  background-color: #fff;
+  padding: 18px;
+  border-radius: 16px;
+  border: 2px solid #e1e3e7;
+  position: relative;
+}
+
+#relatedProducts .related-items .item .inner .special {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+}
+
+
+#relatedProducts .related-items .item .inner .accessory {
+  background-color: #00BBA7;
+}
+
+#relatedProducts .related-items .item .inner .essential {
+  background-color: #00C950;
+}
+
+#relatedProducts .related-items .item .inner .power {
+  background-color: #00B8DB;
+}
+
+#relatedProducts .related-items .item .inner .safety {
+  background-color: #FF6900;
+}
+
+
+#relatedProducts .related-items .item .inner .item-img {
+  padding-bottom: 15px;
+}
+
+#relatedProducts .related-items .item .inner .item-img img {
+  width: 100%;
+  height: 192px;
+  border-radius: 12px;
+}
+
+#relatedProducts .related-items .item .inner h3 {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+#relatedProducts .related-items .item .inner p {
+  line-height: 24px;
+  margin-bottom: 16px;
+}
+
+#relatedProducts .related-items .item .inner .price  span {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  float: left;
+}
+
+
+#relatedProducts .related-items .item .inner .price button {
+  color: #fff;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 3.40282e38px;
+  background-color: #7f22fe;
+  float: right;
+}
+
+#relatedProducts .btn-view {
+  margin-top: 48px;
+  text-align: center;
+}
+
+#relatedProducts .btn-view a {
+  background-color: transparent;
+  color: #7f22fe;
+  font-weight: 600;
+  border-radius: 3.40282e38px;
+  border: 1px solid #7f22fe;
+  padding: 16px 32px;
 }
