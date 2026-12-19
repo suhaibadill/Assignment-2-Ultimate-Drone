@@ -523,6 +523,41 @@ li {
   margin-right: 10px;
 }
 
+#reviews .rating-card .rating-statistics .outer-shap .inner-one {
+  background-color: #F0B100;
+  width: 80%;
+  height: 100%;
+  border-radius: 3.40282e38px;
+}
+
+#reviews .rating-card .rating-statistics .outer-shap .inner-two {
+  background-color: #F0B100;
+  width: 20%;
+  height: 100%;
+  border-radius: 3.40282e38px;
+}
+
+#reviews .rating-card .rating-statistics .outer-shap .inner-three {
+  background-color: #F0B100;
+  width: 6%;
+  height: 100%;
+  border-radius: 3.40282e38px;
+}
+
+#reviews .rating-card .rating-statistics .outer-shap .inner-four {
+  background-color: #F0B100;
+  width: 2%;
+  height: 100%;
+  border-radius: 3.40282e38px;
+}
+
+#reviews .rating-card .rating-statistics .outer-shap .inner-five {
+  background-color: #F0B100;
+  width: 0.5%;
+  height: 100%;
+  border-radius: 3.40282e38px;
+}
+
 #reviews .rating-card .rating-statistics .statistics .stats {
   font-size: 14px;
 }
@@ -632,6 +667,7 @@ li {
   .custmoer-review
   .rating-number {
   margin-left: 8px;
+  font-size: 14px;
 }
 
 #reviews .customers-reiews .customer .header .right {
@@ -785,6 +821,7 @@ li {
 
 .footer .info .logo .name {
   font-size: 24px;
+  font-weight: 700;
   margin-top: 5px;
   float: left;
   color: #fff;
@@ -846,7 +883,7 @@ li {
 
 .footer .products ul li,
 .footer .support ul li,
-.footer .support ul li {
+.footer .company ul li {
   margin-bottom: 12px;
   color: #ffffff7e;
 }
